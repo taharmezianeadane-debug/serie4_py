@@ -1,0 +1,2 @@
+Bonjour, c'est une ligne de texte !
+Voici une deuxième ligne.
