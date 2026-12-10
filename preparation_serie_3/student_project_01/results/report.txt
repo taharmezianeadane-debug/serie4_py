@@ -1,0 +1,9 @@
+STUDENT CLASS ANALYSIS
+======================
+
+Mean: 9.53
+Median: 10.76
+Standard deviation: 3.34
+Minimum average: 2.88
+Maximum average: 13.60
+Mean age: 23.30
